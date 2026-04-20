@@ -1,0 +1,20 @@
+algoritmo esnceder la moto 
+
+1) busco las llaves de la moto
+2) inserto las llaves en el siwd 
+3) giro la llaves
+4) preciono los frenos
+5) preciono el star
+
+ seudocodigo
+
+Inicio_Encendido_Moto
+     Buscando llaves de la moto
+     Insertar llaves en el switch
+     Girar las llaves a posición ON.
+    
+    Presionar los frenos 
+    Presionando el botón de Start
+    
+    ¡Moto encendida!
+Fin_Encendido_Moto
