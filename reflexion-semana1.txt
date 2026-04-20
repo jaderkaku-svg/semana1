@@ -1,0 +1,14 @@
+Pregunta 4 — Reflexión de la semana
+En un texto de 8 a 10 líneas, responde:
+
+¿Qué relación encuentras entre el uso responsable de la información en internet, 
+la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+
+El uso responsable de la información, la participación ciudadana y el uso de Git convergen en la integridad y la transparencia.
+ Mientras que la ética digital asegura que los datos que compartimos sean veraces, la participación ciudadana utiliza esa base 
+ informativa para influir de forma positiva en la sociedad. Por su parte, herramientas como Git actúan como el puente técnico que garantiza esta trazabilidad;
+  al permitir un registro histórico de cambios y colaboraciones, Git fomenta una cultura de responsabilidad donde cada aporte es transparente y auditable.
+   En conjunto, estas dimensiones promueven un entorno democrático y técnico más sólido, donde el trabajo colectivo no solo es eficiente, 
+   sino también ético, organizado y plenamente consciente de su impacto social.
+   Al final del día, la conexión es el compromiso con la verdad y el orden. No sirve de nada ser un ciudadano activo en internet si lo que compartimos es ruido o datos falsos, 
+   del mismo modo que no sirve de nada un equipo técnico trabajando a ciegas
